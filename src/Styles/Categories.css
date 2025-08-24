@@ -1,0 +1,17 @@
+.Categories_cont {
+  border: 2px solid red;
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Categories_child {
+  border: 2px solid blue;
+  width: 100%;
+  max-width: 97%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}

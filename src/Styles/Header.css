@@ -1,0 +1,162 @@
+.Header_cont {
+  /* border: 2px solid red; */
+  width: 100%;
+  position: fixed;
+  /* margin-top: 10rem; */
+  height: 10vh;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+  align-items: center;
+}
+
+.Header_child {
+  width: 100%;
+  height: 100%;
+  max-width: 95%;
+  /* border: 2px solid blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Header_logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: rgb(0, 183, 255);
+  width: 20%;
+  /* border: 2px solid blue; */
+}
+
+.Header_link {
+  /* border: 2px solid green; */
+  width: 30%;
+  padding: 0.5rem 0rem;
+}
+
+.Header_link ul {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.Header_link ul li {
+  font-size: 1.1rem;
+  color: rgb(0, 142, 198);
+  /* font-weight: ; */
+  cursor: pointer;
+  transition: all ease-in-out 0.5s;
+}
+
+.Header_link ul li:hover {
+  transform: scale(1.05);
+}
+
+.Header_icons {
+  /* border: 2px solid red; */
+  width: 20%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.The_icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon {
+  font-size: 1.3rem;
+  color: gray;
+}
+
+.mobile_nav {
+  display: none;
+  position: relative;
+}
+
+.menu_icon {
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.mb_cnt {
+  position: absolute;
+  /* border: 2px solid red; */
+  background-color: white;
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+  padding: 0.5rem;
+  width: 14rem;
+  /* left: -370%; */
+  right: 0;
+  height: 10rem;
+  /* background-color: gray; */
+  top: 150%;
+  /* bottom: 0; */
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 5%;
+}
+
+.mb_cnt ul {
+  list-style: none;
+  /* border: 2px solid orange; */
+  height: 70%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.mb_cnt ul li {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all ease-in-out 0.5s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mb_cnt ul li:hover {
+  color: rgb(0, 183, 255);
+}
+
+.mb_close {
+  /* position: relative; */
+  height: 15%;
+  /* border: 2px solid black; */
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  /* right: 0; */
+}
+
+.close {
+  font-size: 2.5rem;
+  cursor: pointer;
+  font-weight: bolder;
+}
+
+@media screen and (max-width: 998px) {
+  .icon {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .Header_link {
+    display: none;
+  }
+
+  .Header_icons {
+    display: none;
+  }
+
+  .mobile_nav {
+    display: block;
+  }
+}
