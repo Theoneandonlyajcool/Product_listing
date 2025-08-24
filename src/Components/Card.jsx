@@ -5,7 +5,8 @@ const Card = ({ Card_data }) => {
   const rd3 = Math.floor(Math.random() * 300);
   // console.log(rd1, rd2, rd3);
   const desc_len = Card_data.description;
-  console.log(desc_len.length);
+  // console.log(desc_len.length);
+  // console.log(Card_data);
 
   return (
     <div
